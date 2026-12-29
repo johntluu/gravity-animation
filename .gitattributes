@@ -1,0 +1,5 @@
+# Bundled third-party code, left out of the language stats
+ext/** linguist-vendored
+src/stb_image.h linguist-vendored
+src/tiny_obj_loader.h linguist-vendored
+*.h linguist-language=C++
